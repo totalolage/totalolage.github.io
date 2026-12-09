@@ -45,14 +45,21 @@ export const companies = {
   },
   gooddata: {
     name: "GoodData.ai",
+    href: "https://www.gooddata.ai/",
+    logo: "/logos/gooddata-light.svg",
+    darkLogo: "/logos/gooddata-dark.svg",
   },
   deskohub: {
     name: "Deskohub Workspace",
     href: "https://workspace.deskohub.cz",
+    logo: "/logos/deskohub-light.svg",
+    darkLogo: "/logos/deskohub-dark.svg",
   },
   kvitbit: {
     name: "Kvitbit",
     href: "https://kvitbit.com",
+    logo: "/logos/kvitbit-light.svg",
+    darkLogo: "/logos/kvitbit-dark.svg",
   },
   groupon: {
     name: "Groupon",
@@ -145,9 +152,9 @@ export const toolBadges = ["git", "opencode", "neovim", "arch", "macos", "docker
 
 | Company | Dates | Role | Project(s) | Technologies |
 |---------|-------|------|------------|--------------|
-| <Company name={companies.gooddata.name} /> | Oct 2026–Present | Software Engineer | | |
-| <Company name={companies.deskohub.name} href={companies.deskohub.href} /> | Feb 2026–Present | Founder | [GitHub repository](https://github.com/Deskohub/deskohub-site) | |
-| <Company name={companies.kvitbit.name} href={companies.kvitbit.href} /> | Present | Founder | [GitHub repository](https://github.com/KvitBit/KvitBit) | |
+| <Company name={companies.gooddata.name} href={companies.gooddata.href} logo={companies.gooddata.logo} darkLogo={companies.gooddata.darkLogo} printLogo={companies.gooddata.logo} /> | Oct 2026–Present | Software Engineer | | GoodData SDK, React, Turborepo, Tailwind CSS, TanStack Query |
+| <Company name={companies.deskohub.name} href={companies.deskohub.href} logo={companies.deskohub.logo} darkLogo={companies.deskohub.darkLogo} printLogo={companies.deskohub.logo} /> | Feb 2026–Present | Founder | [GitHub org](https://github.com/Deskohub) | Next.js, React, TypeScript, Effect, TanStack Query, Tailwind CSS, Drizzle ORM, PostgreSQL, Turborepo |
+| <Company name={companies.kvitbit.name} href={companies.kvitbit.href} logo={companies.kvitbit.logo} darkLogo={companies.kvitbit.darkLogo} printLogo={companies.kvitbit.logo} /> | Present | Founder | [GitHub org](https://github.com/KvitBit) | Bun, TypeScript, Effect, Vite, Tailwind CSS, PostgreSQL, Expo, React Native, Turborepo |
 | <Company name={companies.deutscheBoerse.name} href={companies.deutscheBoerse.href} logo={companies.deutscheBoerse.logo} /> | Q1-Q2 2026 | Lead Product Engineer | Internal market administration tool | Effect, TypeScript, React, protobuf, WebSockets |
 | <Company name={companies.groupon.name} href={companies.groupon.href} logo={companies.groupon.logo} /> | 2023-2025 | IC, Tech Lead on Checkout Team | Ecommerce Checkout & Post-purchase experience | Next, React, Typescript, NX, Apollo, GraphQL, Tailwind, Adyen, React Testing Library, Jest, Playwright, Zustand, Storybook |
 | <Company name={companies.thimble.name} href={companies.thimble.href} logo={companies.thimble.logo} printLogo={companies.thimble.printLogo} /> | 2020-2023 | Fullstack IC | Circularo mobile web app, Unikol web, Galerie Gema auction site + others | Next, React, Typescript, Tailwind, React Query, Apollo, GraphQL, Socket.io, Emotion, TypeORM, Styled Components, Nodemailer, PostgreSQL |

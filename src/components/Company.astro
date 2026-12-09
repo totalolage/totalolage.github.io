@@ -1,13 +1,14 @@
 ---
 export interface Props {
   href?: string | undefined;
+  darkLogo?: string | undefined;
   logo?: string | undefined;
   name: string;
   monogram?: string | undefined;
   printLogo?: string | undefined;
 }
 
-const { href, logo, name, monogram = name.slice(0, 1), printLogo } = Astro.props;
+const { darkLogo, href, logo, name, monogram = name.slice(0, 1), printLogo } = Astro.props;
 ---
 
 <a href={href} class:list={[!href && "pointer-events-none text-inherit"]}>
@@ -21,9 +22,18 @@ const { href, logo, name, monogram = name.slice(0, 1), printLogo } = Astro.props
             class:list={[
               "h-5 w-5 rounded-sm bg-transparent object-contain",
               printLogo && "print:hidden",
+              darkLogo && "dark:hidden",
             ]}
             loading="lazy"
           />
+          {darkLogo && (
+            <img
+              src={darkLogo}
+              alt=""
+              class="hidden h-5 w-5 rounded-sm bg-transparent object-contain dark:block print:hidden"
+              loading="lazy"
+            />
+          )}
           {printLogo && (
             <img
               src={printLogo}
