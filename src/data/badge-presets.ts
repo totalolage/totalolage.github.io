@@ -137,11 +137,10 @@ export default {
   },
   alchemy: {
     label: "Alchemy",
-    href: "https://www.alchemy.com/",
-    color: "#363FF9",
+    href: "https://alchemy.run/",
+    color: "#0A0A0A",
     variant: "plastic",
-    logo: "alchemy",
-    logoColor: "white",
+    logo: badgeIcons.alchemyRun,
   },
   tanstackTable: {
     label: "TanStack Table",
