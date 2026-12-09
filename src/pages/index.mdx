@@ -3,7 +3,7 @@ layout: "@layouts/mdxDefault.astro"
 title: "Resumé"
 author: "Filip Kalný"
 description: "My personal resumé"
-date: "2026-01-14"
+date: "2026-12-09"
 ---
 import { AstroFont } from "astro-font";
 
@@ -42,6 +42,17 @@ export const companies = {
     name: "Deutsche Börse",
     href: "https://www.deutsche-boerse.com/",
     logo: "/logos/deutsche-boerse.svg",
+  },
+  gooddata: {
+    name: "GoodData.ai",
+  },
+  deskohub: {
+    name: "Deskohub Workspace",
+    href: "https://workspace.deskohub.cz",
+  },
+  kvitbit: {
+    name: "Kvitbit",
+    href: "https://kvitbit.com",
   },
   groupon: {
     name: "Groupon",
@@ -134,6 +145,9 @@ export const toolBadges = ["git", "opencode", "neovim", "arch", "macos", "docker
 
 | Company | Dates | Role | Project(s) | Technologies |
 |---------|-------|------|------------|--------------|
+| <Company name={companies.gooddata.name} /> | Oct 2026–Present | Software Engineer | | |
+| <Company name={companies.deskohub.name} href={companies.deskohub.href} /> | Feb 2026–Present | Founder | [GitHub repository](https://github.com/Deskohub/deskohub-site) | |
+| <Company name={companies.kvitbit.name} href={companies.kvitbit.href} /> | Present | Founder | [GitHub repository](https://github.com/KvitBit/KvitBit) | |
 | <Company name={companies.deutscheBoerse.name} href={companies.deutscheBoerse.href} logo={companies.deutscheBoerse.logo} /> | Q1-Q2 2026 | Lead Product Engineer | Internal market administration tool | Effect, TypeScript, React, protobuf, WebSockets |
 | <Company name={companies.groupon.name} href={companies.groupon.href} logo={companies.groupon.logo} /> | 2023-2025 | IC, Tech Lead on Checkout Team | Ecommerce Checkout & Post-purchase experience | Next, React, Typescript, NX, Apollo, GraphQL, Tailwind, Adyen, React Testing Library, Jest, Playwright, Zustand, Storybook |
 | <Company name={companies.thimble.name} href={companies.thimble.href} logo={companies.thimble.logo} printLogo={companies.thimble.printLogo} /> | 2020-2023 | Fullstack IC | Circularo mobile web app, Unikol web, Galerie Gema auction site + others | Next, React, Typescript, Tailwind, React Query, Apollo, GraphQL, Socket.io, Emotion, TypeORM, Styled Components, Nodemailer, PostgreSQL |
