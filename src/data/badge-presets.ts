@@ -135,6 +135,14 @@ export default {
     logo: "react-query",
     logoColor: "white",
   },
+  alchemy: {
+    label: "Alchemy",
+    href: "https://www.alchemy.com/",
+    color: "#363FF9",
+    variant: "plastic",
+    logo: "alchemy",
+    logoColor: "white",
+  },
   tanstackTable: {
     label: "TanStack Table",
     href: "https://tanstack.com/table/latest",
@@ -290,6 +298,12 @@ export default {
     variant: "plastic",
     logo: badgeIcons.opencode,
     logoColor: "white",
+  },
+  t3Code: {
+    label: "T3 Code",
+    href: "https://t3.codes/",
+    color: "#1F2937",
+    variant: "plastic",
   },
   claudeCode: {
     label: "Claude Code",
